@@ -20,7 +20,7 @@ void print(const Container& con) {
 
 int main() {
 	std::set<std::string> testSet = { "one", "two", "three", "four" };
-	print(testSet); // four one three two. помните почему такой порядок? :)
+	print(testSet); // four one three two. РїРѕРјРЅРёС‚Рµ РїРѕС‡РµРјСѓ С‚Р°РєРѕР№ РїРѕСЂСЏРґРѕРє? :)
 
 	std::list<std::string> testList = { "one", "two", "three", "four" };
 	print(testList); // one, two, three, four
